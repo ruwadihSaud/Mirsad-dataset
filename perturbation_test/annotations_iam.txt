@@ -1,0 +1,14 @@
+# IAM-format annotations for the 10 character-perturbation test images
+# Extracted from: data/INF-ENIT Kaggle/vocwords_train.txt
+# format: word_id ok gray_level x y w h tag transcription
+#
+ae07_037sw ok 128 0 0 468 135 WORD درةالهدا
+ae07_039_w3sw ok 128 0 0 637 117 WORD صليهالا
+ae09_054_w1sw ok 128 0 0 248 105 WORD قحل
+ae26_004_w2sw ok 128 0 0 197 94 WORD صبحال
+ae29_008sw ok 128 0 0 384 79 WORD صورةالمن
+ae29_009_w2sw ok 128 0 0 269 107 WORD مخألشا
+ae70_013sw ok 128 0 0 401 86 WORD ودةالجوا
+ae88_048_w1sw ok 128 0 0 643 165 WORD نستو
+ae89_006sw ok 128 0 0 455 144 WORD سةالرشار
+ae90_041_w2sw ok 128 0 0 286 110 WORD سمينةيا

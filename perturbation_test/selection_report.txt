@@ -1,0 +1,129 @@
+INF-ENIT Kaggle – Perturbation Test Image Selection Report
+============================================================
+
+Train images analysed : 1719
+Top characters used   : 15
+(char×pos) universe   : 45
+Pairs covered         : 38 / 45
+
+Global character frequencies (top characters):
+   1. 'ا'  freq=1346
+   2. 'ل'  freq=820
+   3. 'ي'  freq=614
+   4. 'ر'  freq=603
+   5. 'ن'  freq=408
+   6. 'م'  freq=394
+   7. 'و'  freq=386
+   8. 'ة'  freq=369
+   9. 'ب'  freq=350
+  10. 'د'  freq=295
+  11. 'س'  freq=259
+  12. 'ح'  freq=221
+  13. 'ع'  freq=206
+  14. 'ق'  freq=195
+  15. 'ز'  freq=161
+
+Selected images & their (char, position) pairs:
+------------------------------------------------------------
+
+[ 1] ae07_039_w3.bmp
+     Word length : 13 characters
+     Top-char pairs:
+       'ا' – initial
+       'ا' – initial
+       'ب' – initial
+       'ق' – initial
+       'ل' – initial
+       'ا' – medial
+       'ة' – medial
+       'ل' – final
+       'ي' – final
+
+[ 2] ae88_048_w1.bmp
+     Word length : 11 characters
+     Top-char pairs:
+       'س' – initial
+       'ن' – initial
+       'و' – initial
+       'ا' – medial
+       'ب' – medial
+       'ق' – medial
+       'ل' – medial
+       'ا' – final
+       'ة' – final
+
+[ 3] ae90_041_w2.bmp
+     Word length : 7 characters
+     Top-char pairs:
+       'ا' – initial
+       'ي' – initial
+       'س' – medial
+       'م' – medial
+       'ي' – medial
+       'ة' – final
+       'ن' – final
+
+[ 4] ae29_008.bmp
+     Word length : 8 characters
+     Top-char pairs:
+       'ل' – initial
+       'م' – initial
+       'ن' – medial
+       'ة' – final
+       'ر' – final
+       'و' – final
+
+[ 5] ae89_006.bmp
+     Word length : 8 characters
+     Top-char pairs:
+       'ا' – initial
+       'ر' – initial
+       'ل' – initial
+       'ا' – medial
+       'ر' – medial
+       'ة' – final
+       'س' – final
+
+[ 6] ae70_013.bmp
+     Word length : 8 characters
+     Top-char pairs:
+       'ل' – initial
+       'و' – medial
+       'و' – medial
+       'ة' – final
+       'د' – final
+
+[ 7] ae26_004_w2.bmp
+     Word length : 5 characters
+     Top-char pairs:
+       'ا' – initial
+       'ل' – initial
+       'ح' – medial
+       'ب' – final
+       'ح' – final
+
+[ 8] ae29_009_w2.bmp
+     Word length : 7 characters
+     Top-char pairs:
+       'د' – initial
+       'ل' – initial
+       'ا' – medial
+       'م' – final
+
+[ 9] ae07_037.bmp
+     Word length : 8 characters
+     Top-char pairs:
+       'ا' – initial
+       'ل' – initial
+       'ا' – medial
+       'د' – medial
+       'د' – medial
+       'ة' – final
+       'ر' – final
+
+[10] ae09_054_w1.bmp
+     Word length : 3 characters
+     Top-char pairs:
+       'ح' – initial
+       'ق' – final
+       'ل' – final
