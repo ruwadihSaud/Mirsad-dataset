@@ -1,0 +1,810 @@
+<?xml version="1.0" encoding="utf-8"?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <task>
+      <id>2351065</id>
+      <name>external_data_test</name>
+      <size>50</size>
+      <mode>annotation</mode>
+      <overlap>0</overlap>
+      <bugtracker></bugtracker>
+      <created>2026-06-19 23:53:18.232212+00:00</created>
+      <updated>2026-06-20 16:49:14.164686+00:00</updated>
+      <subset>default</subset>
+      <start_frame>0</start_frame>
+      <stop_frame>49</stop_frame>
+      <frame_filter></frame_filter>
+      <segments>
+        <segment>
+          <id>4132856</id>
+          <start>0</start>
+          <stop>49</stop>
+          <url>https://app.cvat.ai/api/tasks/2351065/dataset/export/api/jobs/4134730</url>
+        </segment>
+      </segments>
+      <owner>
+        <username>ruwadih20@gmail.com</username>
+        <email>ruwadih20@gmail.com</email>
+      </owner>
+      <assignee></assignee>
+      <labels>
+        <label>
+          <name>ا</name>
+          <color>#a3bea1</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>ل</name>
+          <color>#acc4aa</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>ي</name>
+          <color>#b5cbb3</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>ر</name>
+          <color>#bed1bd</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>ن</name>
+          <color>#c7d8c6</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>م</name>
+          <color>#d1ded0</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>و</name>
+          <color>#dae5d9</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>ة</name>
+          <color>#e3ebe2</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>ب</name>
+          <color>#ecf2ec</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>د</name>
+          <color>#f5f8f5</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>س</name>
+          <color>#92ab90</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>ح</name>
+          <color>#829880</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>ع</name>
+          <color>#728570</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>ق</name>
+          <color>#617260</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>ت</name>
+          <color>#515f50</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>ز</name>
+          <color>#414c40</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>ش</name>
+          <color>#303930</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>ف</name>
+          <color>#202620</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>ج</name>
+          <color>#101310</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>ه</name>
+          <color>#080908</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>ط</name>
+          <color>#182f18</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>ك</name>
+          <color>#285528</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>ص</name>
+          <color>#388e38</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>لا</name>
+          <color>#48b448</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>خ</name>
+          <color>#586958</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>أ</name>
+          <color>#687968</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>ض</name>
+          <color>#791978</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>ذ</name>
+          <color>#894688</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>ظ</name>
+          <color>#99a598</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>غ</name>
+          <color>#a70eb8</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>ث</name>
+          <color>#b934cb</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>ى</name>
+          <color>#cb5ae7</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>ئ</name>
+          <color>#d593a5</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>ء</name>
+          <color>#e7b9ae</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>ؤ</name>
+          <color>#0404d4</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>إ</name>
+          <color>#0c2af0</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>آ</name>
+          <color>#145004</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>0</name>
+          <color>#7d050a</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>1</name>
+          <color>#d12345</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>2</name>
+          <color>#350dea</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>6</name>
+          <color>#57236b</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>7</name>
+          <color>#1cdda5</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>8</name>
+          <color>#e2bc6e</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>9</name>
+          <color>#f067db</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+      </labels>
+    </task>
+    <dumped>2026-06-25 17:30:45.201210+00:00</dumped>
+  </meta>
+  <image id="0" name="arabic_words_001.bmp" width="451" height="380">
+    <box label="ل" source="manual" occluded="0" xtl="170.40" ytl="3.70" xbr="232.33" ybr="250.00" z_order="0">
+    </box>
+    <box label="ح" source="manual" occluded="0" xtl="254.00" ytl="149.90" xbr="446.30" ybr="213.10" z_order="0">
+    </box>
+    <box label="م" source="manual" occluded="0" xtl="0.00" ytl="144.80" xbr="107.40" ybr="374.70" z_order="0">
+    </box>
+  </image>
+  <image id="1" name="arabic_words_002.bmp" width="1046" height="470">
+    <box label="ب" source="manual" occluded="0" xtl="891.70" ytl="76.00" xbr="1046.00" ybr="467.90" z_order="0">
+    </box>
+    <box label="ن" source="manual" occluded="0" xtl="601.90" ytl="0.00" xbr="867.20" ybr="325.80" z_order="0">
+    </box>
+    <box label="ت" source="manual" occluded="0" xtl="3.50" ytl="25.00" xbr="509.00" ybr="344.10" z_order="0">
+    </box>
+  </image>
+  <image id="2" name="arabic_words_003.bmp" width="304" height="233">
+    <box label="خ" source="file" occluded="0" xtl="0.00" ytl="3.00" xbr="77.00" ybr="188.00" z_order="0">
+    </box>
+    <box label="و" source="file" occluded="0" xtl="103.00" ytl="79.00" xbr="170.00" ybr="222.00" z_order="0">
+    </box>
+    <box label="خ" source="file" occluded="0" xtl="192.00" ytl="35.00" xbr="299.00" ybr="134.00" z_order="0">
+    </box>
+  </image>
+  <image id="3" name="arabic_words_004.bmp" width="548" height="228">
+    <box label="ح" source="manual" occluded="0" xtl="189.10" ytl="33.40" xbr="279.00" ybr="103.00" z_order="0">
+    </box>
+    <box label="ء" source="manual" occluded="0" xtl="4.30" ytl="43.70" xbr="65.10" ybr="129.40" z_order="0">
+    </box>
+    <box label="ا" source="file" occluded="0" xtl="78.00" ytl="2.00" xbr="109.00" ybr="133.00" z_order="0">
+    </box>
+    <box label="ص" source="manual" occluded="0" xtl="396.30" ytl="19.00" xbr="543.00" ybr="97.00" z_order="0">
+    </box>
+    <box label="ر" source="manual" occluded="0" xtl="124.10" ytl="72.30" xbr="198.67" ybr="206.50" z_order="0">
+    </box>
+  </image>
+  <image id="4" name="arabic_words_005.bmp" width="330" height="348">
+    <box label="د" source="manual" occluded="0" xtl="247.00" ytl="88.00" xbr="330.00" ybr="164.90" z_order="0">
+    </box>
+    <box label="ا" source="file" occluded="0" xtl="167.00" ytl="0.00" xbr="193.00" ybr="194.00" z_order="0">
+    </box>
+    <box label="ر" source="manual" occluded="0" xtl="6.00" ytl="115.90" xbr="130.00" ybr="342.60" z_order="0">
+    </box>
+  </image>
+  <image id="5" name="arabic_words_006.bmp" width="617" height="180">
+    <box label="ي" source="file" occluded="0" xtl="437.00" ytl="47.00" xbr="515.00" ybr="163.00" z_order="0">
+    </box>
+    <box label="ت" source="manual" occluded="0" xtl="0.00" ytl="18.00" xbr="381.40" ybr="146.00" z_order="0">
+    </box>
+    <box label="ب" source="manual" occluded="0" xtl="564.80" ytl="1.00" xbr="615.00" ybr="173.80" z_order="0">
+    </box>
+  </image>
+  <image id="6" name="arabic_words_007.bmp" width="1003" height="745">
+    <box label="ب" source="manual" occluded="0" xtl="776.00" ytl="264.00" xbr="1002.00" ybr="557.00" z_order="0">
+    </box>
+    <box label="ط" source="file" occluded="0" xtl="422.00" ytl="0.00" xbr="720.00" ybr="570.00" z_order="0">
+    </box>
+    <box label="ه" source="file" occluded="0" xtl="10.00" ytl="259.00" xbr="359.00" ybr="535.00" z_order="0">
+    </box>
+  </image>
+  <image id="7" name="arabic_words_008.bmp" width="317" height="321">
+    <box label="د" source="manual" occluded="0" xtl="235.00" ytl="111.00" xbr="313.60" ybr="179.00" z_order="0">
+    </box>
+    <box label="ر" source="manual" occluded="0" xtl="3.00" ytl="97.60" xbr="142.80" ybr="307.00" z_order="0">
+    </box>
+    <box label="ا" source="manual" occluded="0" xtl="152.50" ytl="3.00" xbr="179.00" ybr="189.00" z_order="0">
+    </box>
+  </image>
+  <image id="8" name="arabic_words_009.bmp" width="524" height="238">
+    <box label="ر" source="manual" occluded="0" xtl="107.00" ytl="101.40" xbr="179.90" ybr="219.00" z_order="0">
+    </box>
+    <box label="ح" source="file" occluded="0" xtl="165.00" ytl="62.00" xbr="307.00" ybr="135.00" z_order="0">
+    </box>
+    <box label="ا" source="file" occluded="0" xtl="77.00" ytl="2.00" xbr="105.00" ybr="164.00" z_order="0">
+    </box>
+    <box label="ص" source="manual" occluded="0" xtl="401.70" ytl="62.50" xbr="522.50" ybr="137.50" z_order="0">
+    </box>
+    <box label="ء" source="manual" occluded="0" xtl="3.00" ytl="75.00" xbr="64.50" ybr="158.00" z_order="0">
+    </box>
+  </image>
+  <image id="9" name="arabic_words_010.bmp" width="617" height="180">
+    <box label="ي" source="file" occluded="0" xtl="437.00" ytl="47.00" xbr="515.00" ybr="163.00" z_order="0">
+    </box>
+    <box label="ب" source="manual" occluded="0" xtl="552.00" ytl="1.00" xbr="615.00" ybr="173.30" z_order="0">
+    </box>
+    <box label="ت" source="manual" occluded="0" xtl="0.00" ytl="18.60" xbr="374.40" ybr="146.00" z_order="0">
+    </box>
+  </image>
+  <image id="10" name="arabic_words_011.bmp" width="221" height="200">
+    <box label="م" source="file" occluded="0" xtl="80.00" ytl="77.00" xbr="142.00" ybr="139.00" z_order="0">
+    </box>
+    <box label="ق" source="file" occluded="0" xtl="139.00" ytl="2.00" xbr="214.00" ybr="133.00" z_order="0">
+    </box>
+    <box label="ر" source="file" occluded="0" xtl="5.00" ytl="95.00" xbr="50.00" ybr="188.00" z_order="0">
+    </box>
+  </image>
+  <image id="11" name="arabic_words_012.bmp" width="496" height="203">
+    <box label="ء" source="manual" occluded="0" xtl="5.00" ytl="69.00" xbr="48.70" ybr="144.00" z_order="0">
+    </box>
+    <box label="ص" source="manual" occluded="0" xtl="325.60" ytl="26.20" xbr="491.80" ybr="101.00" z_order="0">
+    </box>
+    <box label="ح" source="file" occluded="0" xtl="167.00" ytl="34.00" xbr="267.00" ybr="102.00" z_order="0">
+    </box>
+    <box label="ا" source="file" occluded="0" xtl="62.00" ytl="2.00" xbr="95.00" ybr="144.00" z_order="0">
+    </box>
+    <box label="ر" source="manual" occluded="0" xtl="100.70" ytl="68.59" xbr="161.61" ybr="195.40" z_order="0">
+    </box>
+  </image>
+  <image id="12" name="arabic_words_013.bmp" width="371" height="274">
+    <box label="م" source="file" occluded="0" xtl="190.00" ytl="115.00" xbr="252.00" ybr="202.00" z_order="0">
+    </box>
+    <box label="ة" source="manual" occluded="0" xtl="0.00" ytl="63.00" xbr="103.10" ybr="206.20" z_order="0">
+    </box>
+    <box label="ر" source="manual" occluded="0" xtl="105.10" ytl="109.12" xbr="153.54" ybr="267.30" z_order="0">
+    </box>
+    <box label="ث" source="manual" occluded="0" xtl="302.00" ytl="4.50" xbr="368.40" ybr="186.00" z_order="0">
+    </box>
+  </image>
+  <image id="13" name="arabic_words_014.bmp" width="392" height="319">
+    <box label="م" source="manual" occluded="0" xtl="198.80" ytl="116.60" xbr="278.42" ybr="233.24" z_order="0">
+    </box>
+    <box label="ث" source="manual" occluded="0" xtl="281.90" ytl="2.40" xbr="384.00" ybr="182.00" z_order="0">
+    </box>
+    <box label="ر" source="manual" occluded="0" xtl="111.30" ytl="153.00" xbr="173.77" ybr="297.93" z_order="0">
+    </box>
+    <box label="ة" source="manual" occluded="0" xtl="0.00" ytl="83.00" xbr="104.97" ybr="221.80" z_order="0">
+    </box>
+  </image>
+  <image id="14" name="arabic_words_015.bmp" width="1103" height="696">
+    <box label="ب" source="file" occluded="0" xtl="865.00" ytl="324.00" xbr="1098.00" ybr="677.00" z_order="0">
+    </box>
+    <box label="ه" source="manual" occluded="0" xtl="12.00" ytl="174.90" xbr="266.00" ybr="543.00" z_order="0">
+    </box>
+    <box label="ط" source="file" occluded="0" xtl="466.00" ytl="0.00" xbr="847.00" ybr="578.00" z_order="0">
+    </box>
+  </image>
+  <image id="15" name="arabic_words_016.bmp" width="814" height="627">
+    <box label="ب" source="manual" occluded="0" xtl="477.50" ytl="361.90" xbr="559.80" ybr="560.90" z_order="0">
+    </box>
+    <box label="ي" source="manual" occluded="0" xtl="7.30" ytl="265.00" xbr="455.78" ybr="622.70" z_order="0">
+    </box>
+    <box label="ظ" source="manual" occluded="0" xtl="599.40" ytl="0.70" xbr="797.00" ybr="420.00" z_order="0">
+    </box>
+  </image>
+  <image id="16" name="arabic_words_017.bmp" width="522" height="273">
+    <box label="ر" source="manual" occluded="0" xtl="98.70" ytl="135.45" xbr="170.27" ybr="268.80" z_order="0">
+    </box>
+    <box label="ء" source="manual" occluded="0" xtl="5.00" ytl="98.00" xbr="41.00" ybr="166.00" z_order="0">
+    </box>
+    <box label="ح" source="file" occluded="0" xtl="192.00" ytl="90.00" xbr="304.00" ybr="167.00" z_order="0">
+    </box>
+    <box label="ص" source="manual" occluded="0" xtl="377.90" ytl="81.00" xbr="519.00" ybr="155.50" z_order="0">
+    </box>
+    <box label="ا" source="manual" occluded="0" xtl="49.60" ytl="5.00" xbr="75.90" ybr="188.40" z_order="0">
+    </box>
+  </image>
+  <image id="17" name="arabic_words_018.bmp" width="291" height="153">
+    <box label="ا" source="file" occluded="0" xtl="92.00" ytl="2.00" xbr="110.00" ybr="89.00" z_order="0">
+    </box>
+    <box label="ز" source="manual" occluded="0" xtl="116.50" ytl="45.90" xbr="165.00" ybr="128.40" z_order="0">
+    </box>
+    <box label="غ" source="manual" occluded="0" xtl="248.00" ytl="40.00" xbr="286.00" ybr="89.00" z_order="0">
+    </box>
+    <box label="ل" source="file" occluded="0" xtl="0.00" ytl="15.00" xbr="73.00" ybr="126.00" z_order="0">
+    </box>
+  </image>
+  <image id="18" name="arabic_words_019.bmp" width="269" height="151">
+    <box label="ز" source="manual" occluded="0" xtl="108.68" ytl="47.58" xbr="167.68" ybr="136.58" z_order="0">
+    </box>
+    <box label="ا" source="file" occluded="0" xtl="91.00" ytl="1.00" xbr="101.00" ybr="101.00" z_order="0">
+    </box>
+    <box label="غ" source="manual" occluded="0" xtl="229.00" ytl="40.70" xbr="264.00" ybr="95.00" z_order="0">
+    </box>
+    <box label="ل" source="manual" occluded="0" xtl="4.90" ytl="12.90" xbr="75.87" ybr="127.20" z_order="0">
+    </box>
+  </image>
+  <image id="19" name="arabic_words_020.bmp" width="523" height="166">
+    <box label="ب" source="file" occluded="0" xtl="489.00" ytl="0.00" xbr="517.00" ybr="155.00" z_order="0">
+    </box>
+    <box label="ت" source="manual" occluded="0" xtl="2.60" ytl="25.39" xbr="330.50" ybr="129.39" z_order="0">
+    </box>
+    <box label="ي" source="file" occluded="0" xtl="379.00" ytl="42.00" xbr="436.00" ybr="159.00" z_order="0">
+    </box>
+  </image>
+  <image id="20" name="arabic_words_021.bmp" width="312" height="161">
+    <box label="أ" source="file" occluded="0" xtl="285.00" ytl="9.00" xbr="308.00" ybr="151.00" z_order="0">
+    </box>
+    <box label="ء" source="manual" occluded="0" xtl="3.00" ytl="96.00" xbr="35.50" ybr="147.60" z_order="0">
+    </box>
+    <box label="س" source="manual" occluded="0" xtl="183.00" ytl="121.60" xbr="247.10" ybr="155.90" z_order="0">
+    </box>
+    <box label="ا" source="file" occluded="0" xtl="52.00" ytl="2.00" xbr="79.00" ybr="138.00" z_order="0">
+    </box>
+    <box label="م" source="file" occluded="0" xtl="102.00" ytl="118.00" xbr="144.00" ybr="155.00" z_order="0">
+    </box>
+  </image>
+  <image id="21" name="arabic_words_022.bmp" width="995" height="573">
+    <box label="ط" source="file" occluded="0" xtl="442.00" ytl="0.00" xbr="692.00" ybr="459.00" z_order="0">
+    </box>
+    <box label="ه" source="manual" occluded="0" xtl="2.50" ytl="151.00" xbr="282.50" ybr="444.00" z_order="0">
+    </box>
+    <box label="ب" source="file" occluded="0" xtl="790.00" ytl="216.00" xbr="990.00" ybr="571.00" z_order="0">
+    </box>
+  </image>
+  <image id="22" name="arabic_words_023.bmp" width="397" height="357">
+    <box label="ر" source="manual" occluded="0" xtl="128.77" ytl="143.10" xbr="208.77" ybr="252.92" z_order="0">
+    </box>
+    <box label="ع" source="manual" occluded="0" xtl="0.00" ytl="124.80" xbr="129.00" ybr="345.00" z_order="0">
+    </box>
+    <box label="ا" source="file" occluded="0" xtl="249.00" ytl="0.00" xbr="283.00" ybr="194.00" z_order="0">
+    </box>
+    <box label="ش" source="file" occluded="0" xtl="326.00" ytl="59.00" xbr="396.00" ybr="179.00" z_order="0">
+    </box>
+  </image>
+  <image id="23" name="arabic_words_024.bmp" width="364" height="155">
+    <box label="ذ" source="file" occluded="0" xtl="308.00" ytl="10.00" xbr="359.00" ybr="101.00" z_order="0">
+    </box>
+    <box label="ى" source="manual" occluded="0" xtl="3.84" ytl="66.80" xbr="213.90" ybr="149.94" z_order="0">
+    </box>
+    <box label="ك" source="manual" occluded="0" xtl="170.00" ytl="0.00" xbr="272.10" ybr="98.00" z_order="0">
+    </box>
+  </image>
+  <image id="24" name="arabic_words_025.bmp" width="245" height="164">
+    <box label="ز" source="manual" occluded="0" xtl="101.00" ytl="38.00" xbr="142.00" ybr="147.00" z_order="0">
+    </box>
+    <box label="ا" source="file" occluded="0" xtl="89.00" ytl="0.00" xbr="102.00" ybr="92.00" z_order="0">
+    </box>
+    <box label="ل" source="manual" occluded="0" xtl="0.00" ytl="4.00" xbr="79.20" ybr="126.70" z_order="0">
+    </box>
+    <box label="غ" source="manual" occluded="0" xtl="198.00" ytl="44.00" xbr="240.80" ybr="107.20" z_order="0">
+    </box>
+  </image>
+  <image id="25" name="arabic_words_026.bmp" width="1503" height="884">
+    <box label="ل" source="file" occluded="0" xtl="401.00" ytl="9.00" xbr="507.00" ybr="526.00" z_order="0">
+    </box>
+    <box label="د" source="manual" occluded="0" xtl="6.00" ytl="218.00" xbr="339.00" ybr="595.00" z_order="0">
+    </box>
+    <box label="و" source="file" occluded="0" xtl="577.00" ytl="207.00" xbr="872.00" ybr="614.00" z_order="0">
+    </box>
+  </image>
+  <image id="26" name="arabic_words_027.bmp" width="229" height="257">
+    <box label="ع" source="file" occluded="0" xtl="172.00" ytl="63.00" xbr="225.00" ybr="127.00" z_order="0">
+    </box>
+    <box label="م" source="manual" occluded="0" xtl="2.40" ytl="94.60" xbr="73.70" ybr="253.30" z_order="0">
+    </box>
+    <box label="ل" source="manual" occluded="0" xtl="74.00" ytl="4.00" xbr="158.60" ybr="143.30" z_order="0">
+    </box>
+  </image>
+  <image id="27" name="arabic_words_028.bmp" width="519" height="237">
+    <box label="ع" source="manual" occluded="0" xtl="110.00" ytl="127.20" xbr="186.10" ybr="226.00" z_order="0">
+    </box>
+    <box label="ة" source="file" occluded="0" xtl="2.00" ytl="38.00" xbr="95.00" ybr="221.00" z_order="0">
+    </box>
+    <box label="ا" source="file" occluded="0" xtl="213.00" ytl="0.00" xbr="254.00" ybr="213.00" z_order="0">
+    </box>
+    <box label="س" source="manual" occluded="0" xtl="317.10" ytl="132.50" xbr="517.00" ybr="227.70" z_order="0">
+    </box>
+  </image>
+  <image id="28" name="arabic_words_029.bmp" width="388" height="337">
+    <box label="ة" source="file" occluded="0" xtl="3.00" ytl="152.00" xbr="118.00" ybr="296.00" z_order="0">
+    </box>
+    <box label="ح" source="manual" occluded="0" xtl="303.00" ytl="214.50" xbr="383.00" ybr="281.00" z_order="0">
+    </box>
+    <box label="ي" source="manual" occluded="0" xtl="194.00" ytl="233.00" xbr="251.40" ybr="333.10" z_order="0">
+    </box>
+    <box label="ا" source="file" occluded="0" xtl="122.00" ytl="0.00" xbr="170.00" ybr="293.00" z_order="0">
+    </box>
+  </image>
+  <image id="29" name="arabic_words_030.bmp" width="424" height="301">
+    <box label="ر" source="file" occluded="0" xtl="314.00" ytl="108.00" xbr="415.00" ybr="286.00" z_order="0">
+    </box>
+    <box label="م" source="manual" occluded="0" xtl="255.00" ytl="102.00" xbr="313.00" ybr="186.20" z_order="0">
+    </box>
+    <box label="ن" source="manual" occluded="0" xtl="4.40" ytl="107.40" xbr="127.00" ybr="208.40" z_order="0">
+    </box>
+    <box label="ا" source="file" occluded="0" xtl="170.00" ytl="1.00" xbr="206.00" ybr="180.00" z_order="0">
+    </box>
+  </image>
+  <image id="30" name="arabic_words_031.bmp" width="355" height="310">
+    <box label="ث" source="manual" occluded="0" xtl="288.60" ytl="3.80" xbr="347.00" ybr="204.40" z_order="0">
+    </box>
+    <box label="ر" source="manual" occluded="0" xtl="87.00" ytl="137.60" xbr="164.21" ybr="300.40" z_order="0">
+    </box>
+    <box label="ة" source="file" occluded="0" xtl="1.00" ytl="104.00" xbr="85.00" ybr="226.00" z_order="0">
+    </box>
+    <box label="م" source="manual" occluded="0" xtl="212.00" ytl="128.00" xbr="282.80" ybr="227.20" z_order="0">
+    </box>
+  </image>
+  <image id="31" name="arabic_words_032.bmp" width="458" height="311">
+    <box label="ص" source="file" occluded="0" xtl="361.00" ytl="94.00" xbr="449.00" ybr="174.00" z_order="0">
+    </box>
+    <box label="ح" source="file" occluded="0" xtl="130.00" ytl="93.00" xbr="240.00" ybr="175.00" z_order="0">
+    </box>
+    <box label="ء" source="manual" occluded="0" xtl="3.00" ytl="116.00" xbr="61.40" ybr="217.00" z_order="0">
+    </box>
+    <box label="ا" source="manual" occluded="0" xtl="78.30" ytl="4.60" xbr="109.00" ybr="211.10" z_order="0">
+    </box>
+    <box label="ر" source="manual" occluded="0" xtl="111.00" ytl="142.50" xbr="138.00" ybr="289.80" z_order="0">
+    </box>
+  </image>
+  <image id="32" name="arabic_words_033.bmp" width="1187" height="700">
+    <box label="ه" source="file" occluded="0" xtl="3.00" ytl="191.00" xbr="413.00" ybr="475.00" z_order="0">
+    </box>
+    <box label="ط" source="file" occluded="0" xtl="568.00" ytl="0.00" xbr="907.00" ybr="487.00" z_order="0">
+    </box>
+    <box label="ب" source="manual" occluded="0" xtl="910.62" ytl="188.20" xbr="1182.50" ybr="500.20" z_order="0">
+    </box>
+  </image>
+  <image id="33" name="arabic_words_034.bmp" width="607" height="308">
+    <box label="ص" source="manual" occluded="0" xtl="126.00" ytl="4.30" xbr="257.00" ybr="192.00" z_order="0">
+    </box>
+    <box label="ص" source="manual" occluded="0" xtl="399.00" ytl="72.80" xbr="601.00" ybr="192.00" z_order="0">
+    </box>
+    <box label="ر" source="manual" occluded="0" xtl="7.00" ytl="176.40" xbr="76.00" ybr="304.20" z_order="0">
+    </box>
+  </image>
+  <image id="34" name="arabic_words_035.bmp" width="905" height="605">
+    <box label="ظ" source="manual" occluded="0" xtl="657.00" ytl="14.00" xbr="903.00" ybr="364.00" z_order="0">
+    </box>
+    <box label="ب" source="file" occluded="0" xtl="498.00" ytl="180.00" xbr="575.00" ybr="434.00" z_order="0">
+    </box>
+    <box label="ي" source="manual" occluded="0" xtl="0.00" ytl="300.10" xbr="468.40" ybr="605.00" z_order="0">
+    </box>
+  </image>
+  <image id="35" name="arabic_words_036.bmp" width="255" height="308">
+    <box label="ا" source="file" occluded="0" xtl="133.00" ytl="0.00" xbr="156.00" ybr="154.00" z_order="0">
+    </box>
+    <box label="د" source="manual" occluded="0" xtl="199.00" ytl="82.00" xbr="248.20" ybr="136.00" z_order="0">
+    </box>
+    <box label="ر" source="file" occluded="0" xtl="2.00" ytl="66.00" xbr="109.00" ybr="288.00" z_order="0">
+    </box>
+  </image>
+  <image id="36" name="arabic_words_037.bmp" width="401" height="122">
+    <box label="ش" source="manual" occluded="0" xtl="332.10" ytl="14.00" xbr="398.20" ybr="103.00" z_order="0">
+    </box>
+    <box label="ي" source="file" occluded="0" xtl="115.00" ytl="63.00" xbr="143.00" ybr="117.00" z_order="0">
+    </box>
+    <box label="س" source="manual" occluded="0" xtl="164.70" ytl="57.30" xbr="238.80" ybr="91.50" z_order="0">
+    </box>
+    <box label="م" source="manual" occluded="0" xtl="272.00" ytl="56.00" xbr="315.20" ybr="99.10" z_order="0">
+    </box>
+    <box label="ة" source="manual" occluded="0" xtl="2.00" ytl="2.00" xbr="85.20" ybr="75.40" z_order="0">
+    </box>
+  </image>
+  <image id="37" name="arabic_words_038.bmp" width="533" height="212">
+    <box label="ل" source="file" occluded="0" xtl="265.00" ytl="0.00" xbr="287.00" ybr="139.00" z_order="0">
+    </box>
+    <box label="ب" source="file" occluded="0" xtl="6.00" ytl="78.00" xbr="239.00" ybr="206.00" z_order="0">
+    </box>
+    <box label="ث" source="manual" occluded="0" xtl="456.50" ytl="3.80" xbr="526.40" ybr="135.00" z_order="0">
+    </box>
+    <box label="ع" source="manual" occluded="0" xtl="305.00" ytl="30.60" xbr="403.70" ybr="137.00" z_order="0">
+    </box>
+  </image>
+  <image id="38" name="arabic_words_039.bmp" width="283" height="233">
+    <box label="ع" source="file" occluded="0" xtl="223.00" ytl="113.00" xbr="280.00" ybr="180.00" z_order="0">
+    </box>
+    <box label="س" source="manual" occluded="0" xtl="103.50" ytl="130.00" xbr="180.00" ybr="170.07" z_order="0">
+    </box>
+    <box label="ل" source="manual" occluded="0" xtl="0.00" ytl="1.00" xbr="97.00" ybr="231.40" z_order="0">
+    </box>
+  </image>
+  <image id="39" name="arabic_words_040.bmp" width="536" height="271">
+    <box label="ر" source="file" occluded="0" xtl="0.00" ytl="81.00" xbr="101.00" ybr="253.00" z_order="0">
+    </box>
+    <box label="ق" source="manual" occluded="0" xtl="192.00" ytl="0.00" xbr="326.00" ybr="199.00" z_order="0">
+    </box>
+    <box label="ص" source="manual" occluded="0" xtl="361.10" ytl="12.00" xbr="535.00" ybr="168.00" z_order="0">
+    </box>
+  </image>
+  <image id="40" name="arabic_words_041.bmp" width="358" height="121">
+    <box label="ة" source="manual" occluded="0" xtl="5.00" ytl="1.00" xbr="81.00" ybr="81.50" z_order="0">
+    </box>
+    <box label="م" source="file" occluded="0" xtl="228.00" ytl="64.00" xbr="258.00" ybr="96.00" z_order="0">
+    </box>
+    <box label="ش" source="file" occluded="0" xtl="312.00" ytl="16.00" xbr="351.00" ybr="90.00" z_order="0">
+    </box>
+    <box label="س" source="manual" occluded="0" xtl="143.00" ytl="65.00" xbr="206.00" ybr="92.40" z_order="0">
+    </box>
+    <box label="ي" source="manual" occluded="0" xtl="97.10" ytl="69.70" xbr="139.10" ybr="118.10" z_order="0">
+    </box>
+  </image>
+  <image id="41" name="arabic_words_042.bmp" width="274" height="205">
+    <box label="ع" source="manual" occluded="0" xtl="220.00" ytl="117.00" xbr="271.00" ybr="175.00" z_order="0">
+    </box>
+    <box label="ل" source="manual" occluded="0" xtl="0.00" ytl="0.00" xbr="90.00" ybr="200.40" z_order="0">
+    </box>
+    <box label="س" source="manual" occluded="0" xtl="120.20" ytl="93.00" xbr="192.70" ybr="143.40" z_order="0">
+    </box>
+  </image>
+  <image id="42" name="arabic_words_043.bmp" width="476" height="288">
+    <box label="م" source="manual" occluded="0" xtl="323.00" ytl="108.00" xbr="385.30" ybr="179.70" z_order="0">
+    </box>
+    <box label="ا" source="manual" occluded="0" xtl="139.00" ytl="0.00" xbr="195.00" ybr="169.00" z_order="0">
+    </box>
+    <box label="ن" source="manual" occluded="0" xtl="4.00" ytl="97.80" xbr="137.00" ybr="214.00" z_order="0">
+    </box>
+    <box label="ر" source="file" occluded="0" xtl="390.00" ytl="97.00" xbr="469.00" ybr="270.00" z_order="0">
+    </box>
+  </image>
+  <image id="43" name="arabic_words_044.bmp" width="411" height="221">
+    <box label="ص" source="manual" occluded="0" xtl="296.30" ytl="62.00" xbr="406.00" ybr="133.90" z_order="0">
+    </box>
+    <box label="ح" source="file" occluded="0" xtl="145.00" ytl="69.00" xbr="258.00" ybr="139.00" z_order="0">
+    </box>
+    <box label="ا" source="file" occluded="0" xtl="68.00" ytl="3.00" xbr="95.00" ybr="164.00" z_order="0">
+    </box>
+    <box label="ء" source="file" occluded="0" xtl="6.00" ytl="99.00" xbr="50.00" ybr="163.00" z_order="0">
+    </box>
+    <box label="ر" source="manual" occluded="0" xtl="102.50" ytl="110.10" xbr="137.00" ybr="205.00" z_order="0">
+    </box>
+  </image>
+  <image id="44" name="arabic_words_045.bmp" width="455" height="261">
+    <box label="ح" source="manual" occluded="0" xtl="320.00" ytl="157.10" xbr="450.20" ybr="219.00" z_order="0">
+    </box>
+    <box label="ة" source="file" occluded="0" xtl="3.00" ytl="132.00" xbr="118.00" ybr="223.00" z_order="0">
+    </box>
+    <box label="ا" source="file" occluded="0" xtl="153.00" ytl="0.00" xbr="184.00" ybr="228.00" z_order="0">
+    </box>
+    <box label="ي" source="file" occluded="0" xtl="195.00" ytl="181.00" xbr="269.00" ybr="253.00" z_order="0">
+    </box>
+  </image>
+  <image id="45" name="arabic_words_046.bmp" width="309" height="263">
+    <box label="ا" source="file" occluded="0" xtl="143.00" ytl="2.00" xbr="165.00" ybr="138.00" z_order="0">
+    </box>
+    <box label="ر" source="manual" occluded="0" xtl="3.00" ytl="95.90" xbr="103.60" ybr="240.00" z_order="0">
+    </box>
+    <box label="د" source="file" occluded="0" xtl="214.00" ytl="102.00" xbr="300.00" ybr="166.00" z_order="0">
+    </box>
+  </image>
+  <image id="46" name="arabic_words_047.bmp" width="351" height="187">
+    <box label="ر" source="manual" occluded="0" xtl="153.60" ytl="26.30" xbr="247.19" ybr="185.50" z_order="0">
+    </box>
+    <box label="د" source="manual" occluded="0" xtl="269.00" ytl="2.00" xbr="346.40" ybr="76.80" z_order="0">
+    </box>
+    <box label="س" source="manual" occluded="0" xtl="7.00" ytl="4.80" xbr="153.30" ybr="119.00" z_order="0">
+    </box>
+  </image>
+  <image id="47" name="arabic_words_048.bmp" width="343" height="213">
+    <box label="أ" source="file" occluded="0" xtl="309.00" ytl="0.00" xbr="341.00" ybr="194.00" z_order="0">
+    </box>
+    <box label="م" source="manual" occluded="0" xtl="132.93" ytl="159.03" xbr="196.93" ybr="208.03" z_order="0">
+    </box>
+    <box label="ا" source="manual" occluded="0" xtl="57.90" ytl="16.00" xbr="87.00" ybr="195.40" z_order="0">
+    </box>
+    <box label="ء" source="manual" occluded="0" xtl="3.40" ytl="147.00" xbr="57.00" ybr="209.30" z_order="0">
+    </box>
+    <box label="س" source="manual" occluded="0" xtl="234.00" ytl="161.00" xbr="294.10" ybr="201.60" z_order="0">
+    </box>
+  </image>
+  <image id="48" name="arabic_words_049.bmp" width="386" height="181">
+    <box label="ك" source="manual" occluded="0" xtl="169.70" ytl="2.60" xbr="380.10" ybr="104.10" z_order="0">
+    </box>
+    <box label="ذ" source="manual" occluded="0" xtl="300.10" ytl="49.20" xbr="354.00" ybr="146.00" z_order="0">
+    </box>
+    <box label="ى" source="manual" occluded="0" xtl="7.00" ytl="70.20" xbr="224.00" ybr="178.06" z_order="0">
+    </box>
+  </image>
+  <image id="49" name="arabic_words_050.bmp" width="656" height="358">
+    <box label="ر" source="file" occluded="0" xtl="3.00" ytl="174.00" xbr="147.00" ybr="346.00" z_order="0">
+    </box>
+    <box label="ص" source="manual" occluded="0" xtl="448.50" ytl="0.00" xbr="654.89" ybr="193.30" z_order="0">
+    </box>
+    <box label="ق" source="manual" occluded="0" xtl="204.00" ytl="7.00" xbr="371.00" ybr="218.00" z_order="0">
+    </box>
+  </image>
+</annotations>
