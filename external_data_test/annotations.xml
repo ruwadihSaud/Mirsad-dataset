@@ -648,7 +648,7 @@
   <image id="33" name="arabic_words_034.bmp" width="607" height="308">
     <box label="ص" source="manual" occluded="0" xtl="126.00" ytl="4.30" xbr="257.00" ybr="192.00" z_order="0">
     </box>
-    <box label="ص" source="manual" occluded="0" xtl="399.00" ytl="72.80" xbr="601.00" ybr="192.00" z_order="0">
+    <box label="ق" source="manual" occluded="0" xtl="399.00" ytl="72.80" xbr="601.00" ybr="192.00" z_order="0">
     </box>
     <box label="ر" source="manual" occluded="0" xtl="7.00" ytl="176.40" xbr="76.00" ybr="304.20" z_order="0">
     </box>
